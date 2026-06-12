@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_tmp_data_null",
+  "source_file": "_tmp.sas",
+  "source_blob_sha": "432c6a863445592c8f553f522f38434594873586",
+  "source_commit": "340a50c69f37d31daf6b24a8087a34bb58df2a2b",
+  "tier": "real_data",
+  "notes": "Minimal DATA _null_ step that prints TEST to the log; no data needed. Verbatim from _tmp.sas with no edits."
+}
